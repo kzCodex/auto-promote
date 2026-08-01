@@ -1,0 +1,6 @@
+{
+  "token": "Tokens",
+  "intervalMinutes": 1,
+  "requestDelayMs": 5000,
+  "timeoutMs": 50000
+}
